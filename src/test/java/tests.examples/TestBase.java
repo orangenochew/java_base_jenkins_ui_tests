@@ -17,8 +17,9 @@ public class TestBase {
         Configuration.browser = "chrome";
         Configuration.browserSize = "1920x1080";
         Configuration.baseUrl = "https://demoqa.com";
-//        Configuration.pageLoadStrategy = "eager";
         Configuration.timeout = 10000; //default 4000
+        Configuration.browserVersion = "160.0";
+        Configuration.remote = "https://user1:1234@selenoid.qa.guru/wd/hub";
     }
     
    /* @AfterEach
